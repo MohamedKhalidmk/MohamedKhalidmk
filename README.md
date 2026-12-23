@@ -16,13 +16,16 @@ Other work includes [PinPointNet](https://github.com/MohamedKhalidmk/PinPointNet
 
 ## LLMs / RAG / Agentic AI
 
+![Anthropic](https://img.shields.io/badge/-Anthropic-191919?style=for-the-badge&logo=anthropic&logoColor=white)
+![Claude](https://img.shields.io/badge/-Claude-D97757?style=for-the-badge&logo=claude&logoColor=white)
+![Claude Code](https://img.shields.io/badge/-Claude%20Code-D97757?style=for-the-badge&logo=claude&logoColor=white)
+![Claude API](https://img.shields.io/badge/-Claude%20API-D97757?style=for-the-badge&logo=claude&logoColor=white)
+![Cohere](https://img.shields.io/badge/-Cohere-39594D?style=for-the-badge&logoColor=white)
+![Qwen](https://img.shields.io/badge/-Qwen-6950EF?style=for-the-badge&logo=qwen&logoColor=white)
 ![vLLM](https://img.shields.io/badge/-vLLM-30A2FF?style=for-the-badge&logo=vllm&logoColor=white)
 ![Hugging Face](https://img.shields.io/badge/-Transformers-FFD21E?style=for-the-badge&logo=huggingface&logoColor=black)
-![Qwen](https://img.shields.io/badge/-Qwen-6950EF?style=for-the-badge&logo=qwen&logoColor=white)
-![Anthropic](https://img.shields.io/badge/-Claude-191919?style=for-the-badge&logo=anthropic&logoColor=white)
 ![LangGraph](https://img.shields.io/badge/-LangGraph-1C3C3C?style=for-the-badge&logo=langchain&logoColor=white)
 ![LangChain](https://img.shields.io/badge/-LangChain-1C3C3C?style=for-the-badge&logo=langchain&logoColor=white)
-![Cohere](https://img.shields.io/badge/-Cohere-39594D?style=for-the-badge&logoColor=white)
 ![Weaviate](https://img.shields.io/badge/-Weaviate-4D6BFE?style=for-the-badge&logo=weaviate&logoColor=white)
 ![FAISS](https://img.shields.io/badge/-FAISS-0467DF?style=for-the-badge&logo=meta&logoColor=white)
 
