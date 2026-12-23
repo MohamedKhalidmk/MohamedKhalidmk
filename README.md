@@ -4,7 +4,15 @@
 
 Machine Learning · LLM Systems · AI Agents
 
-AI researcher and engineer; thesis-based MSc at the University of Victoria on memory for LLM agents. Experience across machine learning research and engineering: training and fine-tuning, reinforcement learning, quantization and serving, distributed training on GPU and TPU, retrieval systems and empirical evaluation. Recent work: [Flotilla](https://github.com/MohamedKhalidmk/Flotilla), an end-to-end LLM system built on a 4-bit Qwen with a learned router, deployed across three clouds; an agentic fine-tuning platform; biomedical RAG; and a new Transformer architecture for segmentation.
+AI researcher and engineer; thesis-based MSc at the University of Victoria on memory for LLM agents. Experience across machine learning research and engineering: training and fine-tuning, reinforcement learning, quantization and serving, distributed training on GPU and TPU, retrieval systems and empirical evaluation.
+
+My main project is [Flotilla](https://github.com/MohamedKhalidmk/Flotilla), an end-to-end LLM system built on a 4-bit Qwen3.8-27B. A learned router, trained with offline and live reinforcement learning, picks one of seven reasoning and tool routes for each question. On AIME 2026 it scored 97.5%, against 79.2% for the same model alone, using 63% more tokens. I served it with vLLM and [deployed it across AWS, Azure and Google Cloud](https://github.com/MohamedKhalidmk/flotilla-deploy).
+
+I also built [Smartune](https://github.com/MohamedKhalidmk/smartune), an agentic fine-tuning platform that filters training data, trains with LoRA/QLoRA and forecasts the learning curve during the run. It includes Qwen2 written from scratch in JAX/Flax and benchmarked against PyTorch DDP and FSDP on GPU and TPU.
+
+In healthcare AI, I led the AI work on [MediLink](https://github.com/MediLinkorg), a platform built by a team of six: LangGraph orchestration, retrieval over 77,649 PubMed passages, medical image segmentation, doctor recommendation and a booking agent. It led to my [biomedical reranker benchmark](https://github.com/MohamedKhalidmk/biomedical-reranker-benchmark), which tests whether specialist retrieval models still beat general ones on medical text.
+
+Other work includes [PinPointNet](https://github.com/MohamedKhalidmk/PinPointNet), a transformer trained with privileged information that predicts a full curve from one or two measured points; [AuditMind](https://github.com/MohamedKhalidmk/AuditMind), a 723-contract benchmark comparing static analysis with LLMs for finding smart contract vulnerabilities; and [TRIAD](https://github.com/MohamedKhalidmk/TRIAD), a data model and knowledge graph for clinical records that change over time.
 
 ## LLMs / RAG / Agentic AI
 
