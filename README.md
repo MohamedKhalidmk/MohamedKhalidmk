@@ -1,6 +1,6 @@
 # Mohamed Khaled
 
-**AI Researcher & Engineer | MSc @ UVic **
+**AI Researcher & Engineer | MSc @ UVic**
 
 Machine Learning · LLM Systems · AI Agents
 
