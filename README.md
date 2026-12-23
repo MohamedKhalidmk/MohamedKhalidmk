@@ -22,6 +22,9 @@ Other work includes [PinPointNet](https://github.com/MohamedKhalidmk/PinPointNet
 ![Hugging Face](https://img.shields.io/badge/-Transformers-FFD21E?style=for-the-badge&logo=huggingface&logoColor=black)
 ![FAISS](https://img.shields.io/badge/-FAISS-0467DF?style=for-the-badge&logo=meta&logoColor=white)
 ![Weaviate](https://img.shields.io/badge/-Weaviate-4D6BFE?style=for-the-badge&logo=weaviate&logoColor=white)
+![vLLM](https://img.shields.io/badge/-vLLM-30A2FF?style=for-the-badge&logo=vllm&logoColor=white)
+![Qwen](https://img.shields.io/badge/-Qwen-6950EF?style=for-the-badge&logo=qwen&logoColor=white)
+![Cohere](https://img.shields.io/badge/-Cohere-39594D?style=for-the-badge&logoColor=white)
 
 ## Deep Learning / Training
 
@@ -32,6 +35,11 @@ Other work includes [PinPointNet](https://github.com/MohamedKhalidmk/PinPointNet
 ![NVIDIA](https://img.shields.io/badge/-NVIDIA-76B900?style=for-the-badge&logo=nvidia&logoColor=white)
 ![Google Colab](https://img.shields.io/badge/-Google%20Colab-F9AB00?style=for-the-badge&logo=googlecolab&logoColor=white)
 ![Jupyter](https://img.shields.io/badge/-Jupyter-F37626?style=for-the-badge&logo=jupyter&logoColor=white)
+![JAX](https://img.shields.io/badge/-JAX%20%2F%20Flax-5E35B1?style=for-the-badge&logoColor=white)
+![Google TPU](https://img.shields.io/badge/-Google%20TPU-34A853?style=for-the-badge&logo=googlecloud&logoColor=white)
+![scikit-learn](https://img.shields.io/badge/-scikit--learn-F7931E?style=for-the-badge&logo=scikitlearn&logoColor=white)
+![NumPy](https://img.shields.io/badge/-NumPy-013243?style=for-the-badge&logo=numpy&logoColor=white)
+![pandas](https://img.shields.io/badge/-pandas-150458?style=for-the-badge&logo=pandas&logoColor=white)
 
 ## Backend / Cloud / DevOps
 
@@ -43,6 +51,22 @@ Other work includes [PinPointNet](https://github.com/MohamedKhalidmk/PinPointNet
 ![Git](https://img.shields.io/badge/-Git-F05032?style=for-the-badge&logo=git&logoColor=white)
 ![Linux](https://img.shields.io/badge/-Linux-000000?style=for-the-badge&logo=linux&logoColor=white)
 ![Pytest](https://img.shields.io/badge/-Pytest-0A9EDC?style=for-the-badge&logo=pytest&logoColor=white)
+![Kubernetes](https://img.shields.io/badge/-Kubernetes-326CE5?style=for-the-badge&logo=kubernetes&logoColor=white)
+![Helm](https://img.shields.io/badge/-Helm-0F1689?style=for-the-badge&logo=helm&logoColor=white)
+![Terraform](https://img.shields.io/badge/-Terraform-844FBA?style=for-the-badge&logo=terraform&logoColor=white)
+![Azure](https://img.shields.io/badge/-Azure-0078D4?style=for-the-badge&logoColor=white)
+![Google Cloud](https://img.shields.io/badge/-Google%20Cloud-4285F4?style=for-the-badge&logo=googlecloud&logoColor=white)
+![MLflow](https://img.shields.io/badge/-MLflow-0194E2?style=for-the-badge&logo=mlflow&logoColor=white)
+![Prometheus](https://img.shields.io/badge/-Prometheus-E6522C?style=for-the-badge&logo=prometheus&logoColor=white)
+![Grafana](https://img.shields.io/badge/-Grafana-F46800?style=for-the-badge&logo=grafana&logoColor=white)
+![FastAPI](https://img.shields.io/badge/-FastAPI-009688?style=for-the-badge&logo=fastapi&logoColor=white)
+
+## Languages
+
+![Python](https://img.shields.io/badge/-Python-3776AB?style=for-the-badge&logo=python&logoColor=white)
+![C++](https://img.shields.io/badge/-C%2B%2B-00599C?style=for-the-badge&logo=cplusplus&logoColor=white)
+![Java](https://img.shields.io/badge/-Java-E76F00?style=for-the-badge&logo=openjdk&logoColor=white)
+![SQL](https://img.shields.io/badge/-SQL-4F5B66?style=for-the-badge&logoColor=white)
 
 ## Current Research
 
