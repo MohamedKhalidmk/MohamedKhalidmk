@@ -4,9 +4,7 @@
 
 Machine Learning · LLM Systems · AI Agents
 
-I'm a thesis-based MSc student in Computer Science at the University of Victoria, working on memory for LLM agents. My experience covers machine learning research and engineering: training and fine-tuning, reinforcement learning, quantization and serving, distributed training on GPU and TPU, retrieval systems and empirical evaluation.
-
-Recent work: [Flotilla](https://github.com/MohamedKhalidmk/Flotilla), an end-to-end LLM system built on a 4-bit Qwen with a learned router, [deployed across three clouds](https://github.com/MohamedKhalidmk/flotilla-deploy); [Smartune](https://github.com/MohamedKhalidmk/smartune), an agentic fine-tuning platform; [biomedical RAG](https://github.com/MohamedKhalidmk/biomedical-reranker-benchmark); and a new Transformer architecture for segmentation.
+AI researcher and engineer; thesis-based MSc at the University of Victoria on memory for LLM agents. Experience across machine learning research and engineering: training and fine-tuning, reinforcement learning, quantization and serving, distributed training on GPU and TPU, retrieval systems and empirical evaluation. Recent work: [Flotilla](https://github.com/MohamedKhalidmk/Flotilla), an end-to-end LLM system built on a 4-bit Qwen with a learned router, deployed across three clouds; an agentic fine-tuning platform; biomedical RAG; and a new Transformer architecture for segmentation.
 
 ## LLMs / RAG / Agentic AI
 
