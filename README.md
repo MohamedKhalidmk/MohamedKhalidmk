@@ -78,17 +78,23 @@ Other work includes [PinPointNet](https://github.com/MohamedKhalidmk/PinPointNet
 
 ## Areas I’m Interested In
 
-- Machine Learning & Deep Learning
-- Medical AI & Computer Vision
 - LLMs & Agentic AI
+- Memory for LLM Agents
+- Knowledge Graphs & Graph Neural Networks
 - RAG & Information Retrieval
+- LLM Reasoning, Routing & Tool Use
+- Reinforcement Learning
 - Fine-Tuning & Parameter-Efficient Training
+- Quantization & Efficient Inference
+- LLM Serving & Deployment
 - ML Evaluation & Reproducibility
-- Explainable AI
-- Medical Image Segmentation
-- Recommender Systems
+- Machine Learning & Deep Learning
 - Distributed & Parallel Computing
 - MLOps & AI Systems
+- Explainable AI
+- Medical AI & Computer Vision
+- Medical Image Segmentation
+- Recommender Systems
 - Blockchain Security & DeFi
 
 ## Let's Connect
