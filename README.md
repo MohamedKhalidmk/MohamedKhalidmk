@@ -25,4 +25,4 @@ Recent work: [Flotilla](https://github.com/MohamedKhalidmk/Flotilla), an end-to-
 
 ## Contact
 
-[LinkedIn](https://linkedin.com/in/mohamedkhaled-mk) · [Hugging Face](https://huggingface.co/mohamedkhaledmk7) · [mohamedkhaledmahmood@gmail.com](mailto:mohamedkhaledmahmood@gmail.com)
+[LinkedIn](https://linkedin.com/in/mohamedkhaled-mk) · [Hugging Face](https://huggingface.co/mohamedkhaledmk7) · [mohamedkhaledmahmood@gmail.com](mailto:mohamedkhaledmahmood@gmail.com) · [mabuela@uvic.ca](mailto:mabuela@uvic.ca)
